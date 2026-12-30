@@ -1,0 +1,56 @@
+* {
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    padding: 8px;
+    width: 100px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+.container2{
+    width: 85%;
+    background-color: #2877f7;
+    border-radius: 8px;
+    align-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+
+.sign-up-text{
+    padding-left: 48px;
+}
+
+.secondary-signup{
+    border: 2px solid white;
+    background-color: #2877f7;
+
+}
+
+.sign-up-button {
+    padding-right: 48px;
+}
